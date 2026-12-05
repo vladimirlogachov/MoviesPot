@@ -40,7 +40,7 @@ UI.
 
 ## Tech Stack
 
-- **Language**: Kotlin 2.3.0
+- **Language**: Kotlin
 - **UI**: Compose Multiplatform (Material 3)
 - **Dependency Injection**: Koin
 - **Networking**: Ktor

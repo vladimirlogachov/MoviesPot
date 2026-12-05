@@ -9,5 +9,5 @@ plugins {
     alias(libs.plugins.build.konfig) apply (false)
     alias(libs.plugins.compose.multiplatform) apply (false)
     alias(libs.plugins.detekt) apply (false)
-    alias(libs.plugins.kotzilla) apply (false)
+    alias(libs.plugins.kotzilla) apply (true)
 }

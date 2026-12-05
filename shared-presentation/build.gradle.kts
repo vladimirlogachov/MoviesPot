@@ -48,7 +48,11 @@ kotlin {
     jvm("desktop")
     android {
         namespace = "com.vlohachov.shared.presentation"
-        compileSdk = libs.versions.android.compileSdk.get().toInt()
+        compileSdk {
+            version = release(version = libs.versions.android.compileSdk.get().toInt()) {
+                minorApiLevel = 1
+            }
+        }
         minSdk = libs.versions.android.minSdk.get().toInt()
         withJava()
         withHostTestBuilder {}

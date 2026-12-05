@@ -7,7 +7,11 @@ plugins {
 
 android {
     namespace = "com.vlohachov.moviespot"
-    compileSdk = libs.versions.android.compileSdk.get().toInt()
+    compileSdk {
+        version = release(version = libs.versions.android.compileSdk.get().toInt()) {
+            minorApiLevel = 1
+        }
+    }
 
     defaultConfig {
         applicationId = "com.vlohachov.moviespot"
